@@ -1,25 +1,19 @@
-import React from "react";
-import { Providers } from "@/store/providers";
-import MyApp from "./app";
-import "./global.css";
+﻿import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
+import RootLayoutClient from './RootLayoutClient';
 
+import './global.css';
 
-export const metadata = {
-  title: "Modernize Main Demo",
-  description: "Modernize Main kit",
+export const metadata: Metadata = {
+  title: 'FELLAH',
+  description: 'AI Agronomic Decision Support System',
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="fr">
       <body>
-        <Providers>
-          <MyApp>{children}</MyApp>
-        </Providers>
+        <RootLayoutClient>{children}</RootLayoutClient>
       </body>
     </html>
   );

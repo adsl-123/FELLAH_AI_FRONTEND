@@ -1,14 +1,13 @@
-"use client";
-import { persistor, store } from "./store";
-import { Provider } from "react-redux";
-import { PersistGate } from "redux-persist/integration/react";
+﻿'use client';
 
-export function Providers({ children }: { children: any }) {
-  return (
-    <Provider store={store}>
-      <PersistGate loading={null} persistor={persistor}>
-        {children}
-      </PersistGate>
-    </Provider>
-  );
+import type { ReactNode } from 'react';
+import { Provider } from 'react-redux';
+import { store } from './store';
+
+type Props = {
+  children: ReactNode;
+};
+
+export function StoreProvider({ children }: Props) {
+  return <Provider store={store}>{children}</Provider>;
 }
