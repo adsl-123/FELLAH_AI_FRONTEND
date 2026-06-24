@@ -1,0 +1,38 @@
+﻿# FELLAH FRONTEND TARGET STRUCTURE
+
+src/
+  app/
+    (public)/
+    (platform)/
+    (tenant)/
+    (organization)/
+    auth/
+      platform/login/
+      tenant/login/
+      organization/login/
+  modules/
+    auth/
+    iam/
+    platform-management/
+    tenant-management/
+    organization-management/
+    subscription-management/
+    shared/
+  components/
+    ui/
+    forms/
+    tables/
+    charts/
+    navigation/
+    layout/
+  lib/
+    api/
+    auth/
+    i18n/
+    rbac/
+    session/
+    errors/
+  store/
+    app/
+    auth/
+    ui/

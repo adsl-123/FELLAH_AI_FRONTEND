@@ -1,0 +1,9 @@
+﻿
+FullName                                                                     
+--------                                                                     
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\utils\languages\ar.json
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\utils\languages\ch.json
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\utils\languages\en.json
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\utils\languages\fr.json
+
+

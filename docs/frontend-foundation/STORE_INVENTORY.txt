@@ -1,0 +1,29 @@
+﻿
+FullName                                                                                         
+--------                                                                                         
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps                                 
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\counter                              
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\customizer                           
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\hooks.ts                             
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\providers.tsx                        
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\store.ts                             
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\blog                            
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\chat                            
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\contacts                        
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\eCommerce                       
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\email                           
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\notes                           
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\tickets                         
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\userProfile                     
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\blog\BlogSlice.tsx              
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\chat\ChatSlice.tsx              
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\contacts\ContactSlice.tsx       
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\eCommerce\ECommerceSlice.tsx    
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\email\EmailSlice.tsx            
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\notes\NotesSlice.tsx            
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\tickets\TicketSlice.tsx         
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\apps\userProfile\UserProfileSlice.tsx
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\counter\counterSlice.ts              
+C:\Users\ASUS\Desktop\AEK Labo\FELLAH_AI\frontend\src\store\customizer\CustomizerSlice.tsx       
+
+
