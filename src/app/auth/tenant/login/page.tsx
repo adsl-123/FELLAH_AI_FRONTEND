@@ -1,10 +1,11 @@
-﻿import PlaceholderPage from '@/components/ui/PlaceholderPage';
+﻿import LoginForm from '@/components/auth/LoginForm';
 
-export default function Page() {
+export default function TenantLoginPage() {
   return (
-    <PlaceholderPage
-      title="Tenant Login"
-      description="Login page for tenant administrators."
+    <LoginForm
+      workspace="tenant"
+      title="Connexion Tenant"
+      description="AccÃ¨s rÃ©servÃ© aux administrateurs tenant FELLAH."
     />
   );
 }

@@ -1,10 +1,11 @@
-﻿import PlaceholderPage from '@/components/ui/PlaceholderPage';
+﻿import LoginForm from '@/components/auth/LoginForm';
 
-export default function Page() {
+export default function OrganizationLoginPage() {
   return (
-    <PlaceholderPage
-      title="Organization Login"
-      description="Login page for organization users."
+    <LoginForm
+      workspace="organization"
+      title="Connexion Organization"
+      description="AccÃ¨s rÃ©servÃ© aux utilisateurs d'organisation FELLAH."
     />
   );
 }

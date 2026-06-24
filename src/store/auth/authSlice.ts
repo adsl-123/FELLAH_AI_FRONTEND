@@ -1,39 +1,66 @@
 ﻿import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-
-type WorkspaceType = 'platform' | 'tenant' | 'organization' | null;
+import type { AuthUser, AuthWorkspace } from '@/lib/auth/auth.types';
 
 type AuthState = {
   isAuthenticated: boolean;
-  workspaceType: WorkspaceType;
-  user: unknown | null;
+  workspace: AuthWorkspace | null;
+  user: AuthUser | null;
+  loading: boolean;
+  error: string | null;
 };
 
 const initialState: AuthState = {
   isAuthenticated: false,
-  workspaceType: null,
+  workspace: null,
   user: null,
+  loading: false,
+  error: null,
 };
 
 const authSlice = createSlice({
   name: 'auth',
   initialState,
   reducers: {
-    setAuthenticated(state, action: PayloadAction<boolean>) {
-      state.isAuthenticated = action.payload;
+    loginStart(state) {
+      state.loading = true;
+      state.error = null;
     },
-    setWorkspaceType(state, action: PayloadAction<WorkspaceType>) {
-      state.workspaceType = action.payload;
+    loginSuccess(
+      state,
+      action: PayloadAction<{ user: AuthUser; workspace: AuthWorkspace }>
+    ) {
+      state.loading = false;
+      state.error = null;
+      state.isAuthenticated = true;
+      state.user = action.payload.user;
+      state.workspace = action.payload.workspace;
     },
-    setUser(state, action: PayloadAction<unknown | null>) {
-      state.user = action.payload;
-    },
-    logout(state) {
+    loginFailure(state, action: PayloadAction<string>) {
+      state.loading = false;
+      state.error = action.payload;
       state.isAuthenticated = false;
-      state.workspaceType = null;
       state.user = null;
+      state.workspace = null;
+    },
+    logoutSuccess(state) {
+      state.isAuthenticated = false;
+      state.workspace = null;
+      state.user = null;
+      state.loading = false;
+      state.error = null;
+    },
+    clearAuthError(state) {
+      state.error = null;
     },
   },
 });
 
-export const { setAuthenticated, setWorkspaceType, setUser, logout } = authSlice.actions;
+export const {
+  loginStart,
+  loginSuccess,
+  loginFailure,
+  logoutSuccess,
+  clearAuthError,
+} = authSlice.actions;
+
 export default authSlice.reducer;

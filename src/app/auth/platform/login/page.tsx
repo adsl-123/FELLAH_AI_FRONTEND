@@ -1,10 +1,11 @@
-﻿import PlaceholderPage from '@/components/ui/PlaceholderPage';
+﻿import LoginForm from '@/components/auth/LoginForm';
 
-export default function Page() {
+export default function PlatformLoginPage() {
   return (
-    <PlaceholderPage
-      title="Platform Login"
-      description="Login page for FELLAH platform administrators."
+    <LoginForm
+      workspace="platform"
+      title="Connexion Platform"
+      description="AccÃ¨s rÃ©servÃ© aux administrateurs de la plateforme FELLAH."
     />
   );
 }
