@@ -1,18 +1,15 @@
-﻿import Link from 'next/link';
-import { Box, Drawer, List, ListItemButton, ListItemText, AppBar, Toolbar, Typography } from '@mui/material';
+﻿'use client';
 
-type NavItem = {
-  label: string;
-  href: string;
-};
+import { Box } from '@mui/material';
+import type { NavItem } from '@/config/navigation';
+import FellahTopbar from './FellahTopbar';
+import FellahSidebar from './FellahSidebar';
 
 type FellahWorkspaceLayoutProps = {
   title: string;
   navItems: NavItem[];
   children: React.ReactNode;
 };
-
-const drawerWidth = 280;
 
 export default function FellahWorkspaceLayout({
   title,
@@ -21,40 +18,8 @@ export default function FellahWorkspaceLayout({
 }: FellahWorkspaceLayoutProps) {
   return (
     <Box sx={{ display: 'flex', minHeight: '100vh' }}>
-      <AppBar
-        position="fixed"
-        sx={{
-          zIndex: 1201,
-        }}
-      >
-        <Toolbar>
-          <Typography variant="h6" noWrap>
-            {title}
-          </Typography>
-        </Toolbar>
-      </AppBar>
-
-      <Drawer
-        variant="permanent"
-        sx={{
-          width: drawerWidth,
-          flexShrink: 0,
-          '& .MuiDrawer-paper': {
-            width: drawerWidth,
-            boxSizing: 'border-box',
-            pt: 8,
-          },
-        }}
-      >
-        <List>
-          {navItems.map((item) => (
-            <ListItemButton key={item.href} component={Link} href={item.href}>
-              <ListItemText primary={item.label} />
-            </ListItemButton>
-          ))}
-        </List>
-      </Drawer>
-
+      <FellahTopbar title={title} />
+      <FellahSidebar navItems={navItems} />
       <Box
         component="main"
         sx={{
