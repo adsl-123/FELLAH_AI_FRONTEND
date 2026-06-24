@@ -38,6 +38,7 @@
     "exclude":  [
                     "node_modules",
                     ".next",
-                    "_legacy_modernize_reference"
+                    "_legacy_modernize_reference",
+                    "docs/frontend-foundation"
                 ]
 }
